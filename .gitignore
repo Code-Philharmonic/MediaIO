@@ -1,0 +1,33 @@
+# Build output
+Binaries/
+Intermediate/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.ipch
+
+# Generated project files
+*.vcxproj
+*.vcxproj.filters
+*.slnx
+
+# Compiled objects and debug files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.log
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store

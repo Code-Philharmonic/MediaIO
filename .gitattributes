@@ -1,0 +1,24 @@
+# Normalize line endings: text files are stored with LF in the repository
+# and checked out with the line endings of the platform.
+* text=auto
+
+# Source files
+*.h text
+*.hpp text
+*.cpp text
+*.cs text
+
+# Documentation and configuration
+*.md text
+*.json text
+.gitignore text
+.gitattributes text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.dll binary
+*.lib binary
+*.exe binary
+*.pdb binary
