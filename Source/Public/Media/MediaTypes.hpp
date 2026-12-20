@@ -2,7 +2,8 @@
 
 #pragma once
 
-#include "MediaIOPrivate.hpp"
+#include "CoreMinimal.h"
+#include "Misc/PixelFormat.hpp"
 
 /**
  * Strongly-typed 64-bit integer handle.
